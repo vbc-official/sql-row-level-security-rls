@@ -1,0 +1,17 @@
+{
+  "name": "sql-row-level-security-rls",
+  "displayName": "Enforcing Multi-Tenant Isolation with PostgreSQL Row-Level Security (Thực thi Cô lập Multi-Tenant bằng PostgreSQL Row-Level Security)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sql-row-level-security-rls",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Enforcing Multi-Tenant Isolation with PostgreSQL Row-Level Security | Thực thi Cô lập Multi-Tenant bằng PostgreSQL Row-Level Security - Triển khai cô lập dữ liệu multi-tenant",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sql-row-level-security-rls (Thực thi Cô lập Multi-Tenant bằng PostgreSQL Row-Level Security) to my current task",
+    "Validate inputs and checklist for sql-row-level-security-rls"
+  ]
+}
